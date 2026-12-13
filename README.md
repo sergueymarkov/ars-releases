@@ -2,6 +2,21 @@
 
 *architecture modeling as a craft* — a keyboard-first desktop editor for ArchiMate® 3.2 models.
 
+<p align="center"><img src="media/ars-hero.gif" width="880" alt="Ars: focus at scale on a 114-element model"></p>
+
+Ars treats an ArchiMate model the way DCC tools (*digital content creation* — 3D, effects, animation)
+treat a scene: one source of truth, many views of it, and every operation one keystroke away.
+
+<table>
+<tr>
+<td width="33%"><img src="media/ars-hotbox.gif" alt="Space hotbox"><br><sub><kbd>Space</kbd> hotbox: pick a layer, then a type.</sub></td>
+<td width="33%"><img src="media/ars-connect.gif" alt="Connect through the validator"><br><sub>Alt-drag to connect — only types ArchiMate allows.</sub></td>
+<td width="33%"><img src="media/ars-panels.gif" alt="Peek, Parameters, Relationship Explorer"><br><sub>Peek, Parameters and the Relationship Explorer follow the selection.</sub></td>
+</tr>
+</table>
+
+<sub>Recorded from the interactive demos on the Ars site.</sub>
+
 This repository only hosts the installers. The links below always point to the **latest** release.
 
 | OS | Download |
